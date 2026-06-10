@@ -18874,7 +18874,7 @@
             <version>1</version>
         </tool>
     </section>
-    <section id="single-cell" name="Single-cell" version="">
+    <section id="single_cell" name="Single-cell" version="">
         <tool file="toolshed.g2.bx.psu.edu/repos/iuc/anndata_import/93dd15e13e6a/anndata_import/import.xml" guid="toolshed.g2.bx.psu.edu/repos/iuc/anndata_import/anndata_import/0.10.3+galaxy0">
             <tool_shed>toolshed.g2.bx.psu.edu</tool_shed>
             <repository_name>anndata_import</repository_name>
