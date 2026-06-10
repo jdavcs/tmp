@@ -23476,7 +23476,7 @@
             <version>1.6.0+galaxy0</version>
         </tool>
     </section>
-    <section id="filter" name="Filter and Sort" version="">
+    <section id="filter_and_sort" name="Filter and Sort" version="">
         <tool file="toolshed.g2.bx.psu.edu/repos/galaxyp/filter_by_fasta_ids/dff7df6fcab5/filter_by_fasta_ids/filter_by_fasta_ids.xml" guid="toolshed.g2.bx.psu.edu/repos/galaxyp/filter_by_fasta_ids/filter_by_fasta_ids/2.3">
             <tool_shed>toolshed.g2.bx.psu.edu</tool_shed>
             <repository_name>filter_by_fasta_ids</repository_name>
