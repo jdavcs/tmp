@@ -12968,7 +12968,7 @@
             <version>0.1.0</version>
         </tool>
     </section>
-    <section id="convert" name="Convert Formats" version="">
+    <section id="convert_formats" name="Convert Formats" version="">
         <tool file="toolshed.g2.bx.psu.edu/repos/iuc/gtftobed12/b026dae67fba/gtftobed12/gtfToBed12.xml" guid="toolshed.g2.bx.psu.edu/repos/iuc/gtftobed12/gtftobed12/357">
             <tool_shed>toolshed.g2.bx.psu.edu</tool_shed>
             <repository_name>gtftobed12</repository_name>
