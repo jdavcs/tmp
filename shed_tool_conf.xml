@@ -22856,7 +22856,7 @@
             <version>2.16.0+galaxy0</version>
         </tool>
     </section>
-    <section id="bxops" name="Operate on Genomic Intervals" version="">
+    <section id="operate_on_genomic_intervals" name="Operate on Genomic Intervals" version="">
         <tool file="toolshed.g2.bx.psu.edu/repos/devteam/subtract/0427ca314f3d/subtract/subtract.xml" guid="toolshed.g2.bx.psu.edu/repos/devteam/subtract/gops_subtract_1/1.0.0">
             <tool_shed>toolshed.g2.bx.psu.edu</tool_shed>
             <repository_name>subtract</repository_name>
