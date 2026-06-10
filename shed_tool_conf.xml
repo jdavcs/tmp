@@ -19660,7 +19660,7 @@
             <version>0.2.3+galaxy4</version>
         </tool>
     </section>
-    <section id="chip-seq" name="ChIP-seq" version="">
+    <section id="chip_seq" name="ChIP-seq" version="">
         <tool file="toolshed.g2.bx.psu.edu/repos/iuc/macs2/86e2413cf3f8/macs2/macs2_predictd.xml" guid="toolshed.g2.bx.psu.edu/repos/iuc/macs2/macs2_predictd/2.2.9.1+galaxy0">
             <tool_shed>toolshed.g2.bx.psu.edu</tool_shed>
             <repository_name>macs2</repository_name>
