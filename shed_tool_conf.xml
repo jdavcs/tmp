@@ -18376,7 +18376,7 @@
             <version>0.1.6</version>
         </tool>
     </section>
-    <section id="plots" name="Graph/Display Data" version="">
+    <section id="graph_display_data" name="Graph/Display Data" version="">
         <tool file="toolshed.g2.bx.psu.edu/repos/iuc/pygenometracks/36b848d5f3ec/pygenometracks/pyGenomeTracks.xml" guid="toolshed.g2.bx.psu.edu/repos/iuc/pygenometracks/pygenomeTracks/3.8+galaxy2">
             <tool_shed>toolshed.g2.bx.psu.edu</tool_shed>
             <repository_name>pygenometracks</repository_name>
