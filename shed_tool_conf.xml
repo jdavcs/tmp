@@ -23520,7 +23520,7 @@
             <version>0.1.5+galaxy0</version>
         </tool>
     </section>
-    <section id="stats" name="Statistics" version="">
+    <section id="statistics" name="Statistics" version="">
         <tool file="toolshed.g2.bx.psu.edu/repos/devteam/plot_from_lda/08affc5d2aef/plot_from_lda/plot_from_lda.xml" guid="toolshed.g2.bx.psu.edu/repos/devteam/plot_from_lda/plot_for_lda_output1/1.0.1">
             <tool_shed>toolshed.g2.bx.psu.edu</tool_shed>
             <repository_name>plot_from_lda</repository_name>
